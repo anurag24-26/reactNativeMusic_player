@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "JioSaavn Player",
+    "slug": "jiosaavn-player",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.demo.jiosaavnplayer"
+    }
+  }
+}
